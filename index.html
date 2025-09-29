@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Landing Page</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-pink-50 text-pink-800">
+  
+  <header class="bg-pink-900 text-white">
+    <div class="max-w-6xl mx-auto flex flex-wrap justify-between items-center p-4">
+      <div class="text-2xl font-bold">mayeda's shop</div>
+      <nav>
+        <ul class="flex space-x-6 text-white text-sm md:text-base">
+          <li><a href="#products" class="hover:text-pink-400">Products</a></li>
+          <li><a href="#about" class="hover:text-pink-400">About</a></li>
+          <li><a href="#contact" class="hover:text-pink-400">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  
+  <section class="text-center py-16 bg-pink-100">
+    <h1 class="text-4xl md:text-5xl font-bold mb-4">Welcome to mayeda's shop</h1>
+    <p class="text-lg md:text-xl">Your one-stop shop for amazing products</p>
+  </section>
+
+  
+  <section id="products" class="max-w-6xl mx-auto px-4 py-16">
+    <h2 class="text-3xl font-bold text-center mb-12">Our Products</h2>
+    <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-8">
+      
+      <div class="bg-white rounded-xl shadow hover:shadow-lg transition p-4 flex flex-col">
+        <img src="jeanss.jpg" alt="jeans 1" class="rounded-md mb-4">
+        <h3 class="text-xl font-semibold mb-2">Jeans</h3>
+        <p class="text-sm mb-4"> Baggy Jeans for Women High Street Boyfriend Pants Vintage Jeans.</p>
+        <button class="bg-pink-900 hover:bg-pink-500 text-white py-2 px-4 rounded">Shop Now</button>
+      </div>
+     
+      <div class="bg-white rounded-xl shadow hover:shadow-lg transition p-4 flex flex-col">
+        <img src="tshirt.jpg" alt="Product 2" class="rounded-md mb-4">
+        <h3 class="text-xl font-semibold mb-2">Tshirt</h3>
+        <p class="text-sm mb-4">Women's Organic Cotton Crew Neck T-shirt .</p>
+        <button class="bg-pink-900 hover:bg-pink-500 text-white py-2 px-4 rounded">Shop Now</button>
+      </div>
+    
+      <div class="bg-white rounded-xl shadow hover:shadow-lg transition p-4 flex flex-col">
+        <img src="belt.jpg" alt="Product 3" class="rounded-md mb-4">
+        <h3 class="text-xl font-semibold mb-2"> Belts</h3>
+        <p class="text-sm mb-4">Skeleteen Grommet Faux Leather Belt - Black Faux Leather.</p>
+        <button class="bg-pink-900 hover:bg-pink-500 text-white py-2 px-4 rounded">Shop Now</button>
+      </div>
+      <!-- Product Card 4 -->
+      <div class="bg-white rounded-xl shadow hover:shadow-lg transition p-4 flex flex-col">
+        <img src="hoodie.jpg" alt="Product 4" class="rounded-md mb-4">
+        <h3 class="text-xl font-semibold mb-2">Hoddie</h3>
+        <p class="text-sm mb-4">Women's Kawaii Hoodie Sweatshirt: Cute Long Sleeve.</p>
+        <button class="bg-pink-900 hover:bg-pink-500 text-white py-2 px-4 rounded">Shop Now</button>
+      </div>
+    </div>
+  </section>
+
+
+  <footer class="bg-pink-900 text-white text-center py-6">
+    <p>&copy; 2025 MyShop. All rights reserved.</p>
+  </footer>
+</body>
+</html>
